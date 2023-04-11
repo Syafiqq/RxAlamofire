@@ -1207,9 +1207,10 @@ extension Reactive where Base: Alamofire.Session {
                      to url: URLConvertible,
                      method: HTTPMethod,
                      headers: HTTPHeaders? = nil,
+                     interceptor: RequestInterceptor? = nil,
                      requestModifier: Alamofire.Session.RequestModifier? = nil) -> Observable<UploadRequest> {
     return request { manager in
-      manager.upload(multipartFormData: multipartFormData, to: url, method: method, headers: headers, requestModifier: requestModifier)
+      manager.upload(multipartFormData: multipartFormData, to: url, method: method, headers: headers, interceptor: interceptor, requestModifier: requestModifier)
     }
   }
 
