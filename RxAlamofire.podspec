@@ -17,14 +17,14 @@ Pod::Spec.new do |s|
 
   s.subspec "Core" do |ss|
     ss.source_files = "Sources/RxAlamofire/*.swift"
-    ss.dependency "RxSwift", "~> 6"
+    ss.dependency "RxSwift", "= 6.7.0"
     ss.dependency "Alamofire", "~> 5"
     ss.framework = "Foundation"
   end
 
   s.subspec "RxCocoa" do |ss|
     ss.source_files = "Sources/RxAlamofire/Cocoa/*.swift"
-    ss.dependency "RxCocoa", "~> 6"
+    ss.dependency "RxCocoa", "= 6.7.0"
     ss.dependency "RxAlamofire/Core"
   end
 end
